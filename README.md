@@ -1,2 +1,18 @@
-# cadastro-produtos-python
-Sistema simples de cadastro de produtos desenvolvido em Python para praticar listas, dicionários e estruturas de repetição.
+# Cadastro de Produtos em Python
+
+Projeto desenvolvido para praticar conceitos básicos de Python.
+
+## Funcionalidades
+
+- Cadastro de produtos
+- Listagem de produtos cadastrados
+- Menu interativo
+- Armazenamento em memória
+
+## Tecnologias Utilizadas
+
+- Python
+
+## Objetivo
+
+Praticar listas, dicionários, estruturas de repetição e condicionais.
